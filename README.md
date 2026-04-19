@@ -1,5 +1,9 @@
 # Admissions Workflow Prototype
 
+This project is a lightweight prototype by Joel Joseph Philip for AI-assisted university admissions research. It shows how live source checks, verification status, and manual review fallback can support a more reliable admissions research workflow.
+
+The prototype focuses on four universities across the US and UK and demonstrates a workflow where users can run live research on demand, review source health, and save results only when they choose to.
+
 ## Candidate
 Joel Joseph Philip
 
