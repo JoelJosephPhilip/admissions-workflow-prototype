@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions Research Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Admissions Workflow Prototype</p>
+          <h1>Admissions Research Agent</h1>
+          <p class="hero-text">
+            A lightweight AI-assisted workflow for researching university
+            admissions with one-click runs, saved preferences, and scheduled
+            tracking.
+          </p>
+          <div class="hero-actions">
+            <button id="runNowButton" class="btn btn-primary">
+              Run Research Now
+            </button>
+            <button id="openScheduleButton" class="btn btn-secondary">
+              Schedule Research
+            </button>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <p class="card-label">Current Workflow</p>
+          <ul class="hero-list">
+            <li>LLM first-pass extraction</li>
+            <li>Official-source verification</li>
+            <li>Field-by-field confidence status</li>
+            <li>Change alerts on tracked schools</li>
+          </ul>
+        </aside>
+      </header>
+
+      <main class="dashboard">
+        <section class="panel panel-highlight">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Preferences</p>
+              <h2>Saved research setup</h2>
+            </div>
+            <span class="status-chip status-live">Live Prototype</span>
+          </div>
+
+          <div class="preferences-grid">
+            <div class="pref-card">
+              <p class="pref-label">Preset</p>
+              <select id="presetSelect">
+                <option value="tracked">My Tracked Universities</option>
+                <option value="us">US Undergraduate</option>
+                <option value="uk">UK Undergraduate</option>
+                <option value="grad">Graduate Admissions</option>
+              </select>
+            </div>
+            <div class="pref-card">
+              <p class="pref-label">Country Filter</p>
+              <select id="countrySelect">
+                <option value="all">All</option>
+                <option value="US">US</option>
+                <option value="UK">UK</option>
+              </select>
+            </div>
+            <div class="pref-card">
+              <p class="pref-label">Cadence</p>
+              <select id="cadenceSelect">
+                <option value="manual">Run on demand</option>
+                <option value="weekly">Weekly refresh</option>
+                <option value="monthly">Monthly refresh</option>
+                <option value="deadline">30 days before deadline</option>
+              </select>
+            </div>
+            <div class="pref-card">
+              <p class="pref-label">Timezone</p>
+              <select id="timezoneSelect">
+                <option value="Asia/Calcutta">Asia/Calcutta</option>
+                <option value="UTC">UTC</option>
+                <option value="Europe/London">Europe/London</option>
+                <option value="America/New_York">America/New_York</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Tracked Schools</p>
+                <h2>University selection</h2>
+              </div>
+              <div class="hero-actions">
+                <button id="savePreferencesButton" class="btn btn-ghost">
+                  Save Current State
+                </button>
+              </div>
+            </div>
+
+            <div id="universityList" class="university-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Monitoring</p>
+                <h2>Schedule settings</h2>
+              </div>
+              <span id="scheduleSummary" class="status-chip status-muted">
+                On-demand only
+              </span>
+            </div>
+
+            <form id="scheduleForm" class="schedule-form">
+              <label>
+                Schedule type
+                <select id="scheduleType">
+                  <option value="manual">Manual only</option>
+                  <option value="one-time">One-time</option>
+                  <option value="weekly">Weekly</option>
+                  <option value="monthly">Monthly</option>
+                  <option value="deadline">Deadline alert</option>
+                </select>
+              </label>
+
+              <label>
+                Preferred day
+                <select id="scheduleDay">
+                  <option value="Monday">Monday</option>
+                  <option value="Tuesday">Tuesday</option>
+                  <option value="Wednesday">Wednesday</option>
+                  <option value="Thursday">Thursday</option>
+                  <option value="Friday">Friday</option>
+                </select>
+              </label>
+
+              <label>
+                Time
+                <input id="scheduleTime" type="time" value="09:00" />
+              </label>
+
+              <label>
+                Notification rule
+                <select id="alertRule">
+                  <option value="changes">Only when verified fields change</option>
+                  <option value="always">Every completed run</option>
+                  <option value="deadline">Only for deadline-related changes</option>
+                </select>
+              </label>
+            </form>
+          </section>
+        </section>
+
+        <section class="content-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Execution</p>
+                <h2>Agent run timeline</h2>
+              </div>
+              <span id="runStatus" class="status-chip status-muted">
+                Idle
+              </span>
+            </div>
+
+            <ol id="timeline" class="timeline"></ol>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Run Summary</p>
+                <h2>Latest execution result</h2>
+              </div>
+            </div>
+
+            <div id="lastRunSummaryCard" class="last-run-summary"></div>
+          </section>
+        </section>
+
+        <section class="content-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Changes</p>
+                <h2>Recent alerts</h2>
+              </div>
+            </div>
+
+            <div id="alertsList" class="alerts-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Status Guide</p>
+                <h2>How to read a run</h2>
+              </div>
+            </div>
+
+            <div class="review-card">
+              <strong>What changes after clicking `Run Research Now`</strong>
+              <p class="review-meta">1. The run status changes to `Running verification`.</p>
+              <p class="review-meta">2. The timeline updates for the current execution.</p>
+              <p class="review-meta">3. The latest execution result updates with run time, live refresh count, and snapshot fallback count.</p>
+              <p class="review-meta">4. Recent alerts and source-status cards reflect what happened in the latest run.</p>
+              <p class="review-meta">5. Nothing is stored unless you click `Save Current State`.</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="content-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Source Health</p>
+                <h2>Refresh status by university</h2>
+              </div>
+            </div>
+
+            <div id="sourceStatusList" class="source-status-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-kicker">Review Queue</p>
+                <h2>Manual reviewer follow-up</h2>
+              </div>
+              <span id="reviewQueueSummary" class="status-chip status-muted">
+                No manual reviews queued
+              </span>
+            </div>
+
+            <div id="manualReviewList" class="review-list"></div>
+          </section>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Results</p>
+              <h2>Verified admissions comparison</h2>
+            </div>
+            <div class="legend">
+              <span class="legend-item">
+                <span class="dot dot-verified"></span> Verified
+              </span>
+              <span class="legend-item">
+                <span class="dot dot-draft"></span> AI draft
+              </span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>University</th>
+                  <th>Deadline</th>
+                  <th>English evidence</th>
+                  <th>Fee</th>
+                  <th>Notable requirement</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="resultsTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="universityTemplate">
+      <label class="university-card">
+        <input type="checkbox" />
+        <span class="checkmark"></span>
+        <span class="university-content">
+          <span class="university-meta"></span>
+          <strong class="university-name"></strong>
+          <span class="university-note"></span>
+        </span>
+      </label>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

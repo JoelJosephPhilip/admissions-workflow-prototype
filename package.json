@@ -1,0 +1,9 @@
+{
+  "name": "admissions-research-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototype for a Callus admissions research agent with local persistence.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

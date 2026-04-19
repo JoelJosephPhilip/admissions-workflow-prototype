@@ -1,0 +1,309 @@
+{
+  "universities": [
+    {
+      "id": "mit",
+      "name": "MIT",
+      "country": "US",
+      "note": "Strong STEM benchmark with English-testing nuance.",
+      "deadline": "November 1 (Early Action) or January 5 (Regular Action)",
+      "english": "English proficiency evidence is strongly recommended in specific cases, not universally required.",
+      "fee": "$75",
+      "requirement": "SAT or ACT required for first-year applicants.",
+      "status": "Verified",
+      "sources": [
+        "https://mitadmissions.org/apply/firstyear/getting-started/",
+        "https://mitadmissions.org/apply/firstyear/tests-scores/"
+      ],
+      "lastVerifiedAt": "2026-04-19T07:45:04.187Z"
+    },
+    {
+      "id": "stanford",
+      "name": "Stanford University",
+      "country": "US",
+      "note": "Good example of optional English exam policy.",
+      "deadline": "November 1 (Restrictive Early Action) or January 5 (Regular Decision)",
+      "english": "English proficiency exams are not required, but applicants may self-report them.",
+      "fee": "$100 nonrefundable",
+      "requirement": "Two teacher recommendation letters required.",
+      "status": "Verified",
+      "sources": [
+        "https://admission.stanford.edu/apply/first-year/index.html",
+        "https://admission.stanford.edu/apply/international/index.html"
+      ],
+      "lastVerifiedAt": "2026-04-19T07:45:05.424Z"
+    },
+    {
+      "id": "oxford",
+      "name": "University of Oxford",
+      "country": "UK",
+      "note": "Cycle-specific deadline requires exact-date handling.",
+      "deadline": "October 15, 2026 at 6:00 PM UK time for 2027 entry",
+      "english": "Higher-level English ability required; proof is typically due after offer, not at initial application.",
+      "fee": "GBP 34.50 via UCAS for the 2027 cycle",
+      "requirement": "Some courses require written work submission by November 10.",
+      "status": "Verified",
+      "sources": [
+        "https://www.ox.ac.uk/admissions/undergraduate/applying/prospectus-overview/your-choice/applying",
+        "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/english-language-requirements",
+        "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
+      ]
+    },
+    {
+      "id": "ucl",
+      "name": "UCL",
+      "country": "UK",
+      "note": "General deadline differs from Medicine deadline.",
+      "deadline": "January 14, 2026 at 18:00 UK time for most courses; October 15, 2025 for Medicine",
+      "english": "Recent evidence required for applicants outside approved majority English-speaking nationalities.",
+      "fee": "GBP 28.95 via UCAS for 2026 entry",
+      "requirement": "Some programs require tests such as TARA, TMUA, or ESAT.",
+      "status": "Verified",
+      "sources": [
+        "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/ucas-explained",
+        "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/english-language-requirements",
+        "https://www.ucas.com/faqs/how-do-i-apply"
+      ]
+    }
+  ],
+  "selectedUniversityIds": [
+    "mit",
+    "stanford",
+    "oxford"
+  ],
+  "filters": {
+    "preset": "tracked",
+    "country": "all",
+    "cadence": "manual",
+    "timezone": "Asia/Calcutta"
+  },
+  "schedule": {
+    "type": "manual",
+    "day": "Monday",
+    "time": "09:00",
+    "rule": "changes"
+  },
+  "alerts": [
+    {
+      "title": "Run completed successfully",
+      "detail": "Verified 3 universities with alert rule changes.",
+      "important": false,
+      "createdAt": "2026-04-19T07:55:10.091Z"
+    },
+    {
+      "title": "Run completed successfully",
+      "detail": "Verified 3 universities with alert rule changes.",
+      "important": false,
+      "createdAt": "2026-04-19T07:55:04.837Z"
+    },
+    {
+      "title": "Run completed successfully",
+      "detail": "Verified 3 universities with alert rule changes.",
+      "important": false,
+      "createdAt": "2026-04-19T07:55:04.505Z"
+    },
+    {
+      "title": "Run completed successfully",
+      "detail": "Verified 3 universities with alert rule changes.",
+      "important": false,
+      "createdAt": "2026-04-19T07:54:55.599Z"
+    },
+    {
+      "title": "Run completed successfully",
+      "detail": "Verified 3 universities with alert rule changes.",
+      "important": false,
+      "createdAt": "2026-04-19T07:51:20.397Z"
+    },
+    {
+      "title": "Run completed successfully",
+      "detail": "Verified 3 universities with alert rule changes.",
+      "important": false,
+      "createdAt": "2026-04-19T07:51:10.688Z"
+    }
+  ],
+  "runHistory": [
+    {
+      "id": "run-1776585310091",
+      "completedAt": "2026-04-19T07:55:10.090Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585304837",
+      "completedAt": "2026-04-19T07:55:04.837Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585304505",
+      "completedAt": "2026-04-19T07:55:04.505Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585295599",
+      "completedAt": "2026-04-19T07:54:55.599Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585080397",
+      "completedAt": "2026-04-19T07:51:20.397Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585070688",
+      "completedAt": "2026-04-19T07:51:10.688Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585070467",
+      "completedAt": "2026-04-19T07:51:10.467Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    },
+    {
+      "id": "run-1776585070237",
+      "completedAt": "2026-04-19T07:51:10.237Z",
+      "selectedCount": 3,
+      "timeline": [
+        {
+          "title": "1. Loaded saved user preferences",
+          "detail": "Preset tracked with timezone Asia/Calcutta."
+        },
+        {
+          "title": "2. Generated AI first-pass extraction",
+          "detail": "Drafted deadlines, English evidence, fees, and notable requirements."
+        },
+        {
+          "title": "3. Verified with official admissions sources",
+          "detail": "Matched university pages and official portals such as UCAS before marking fields verified."
+        },
+        {
+          "title": "4. Stored updated research state",
+          "detail": "Persisted tracked universities, run history, and alerts so future sessions resume from the latest verified snapshot."
+        }
+      ]
+    }
+  ]
+}
