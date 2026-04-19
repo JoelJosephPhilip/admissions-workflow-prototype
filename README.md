@@ -4,9 +4,6 @@ This project is a lightweight prototype by Joel Joseph Philip for AI-assisted un
 
 The prototype focuses on four universities across the US and UK and demonstrates a workflow where users can run live research on demand, review source health, and save results only when they choose to.
 
-## Candidate
-Joel Joseph Philip
-
 ## Overview
 This prototype demonstrates a user-facing admissions research workflow for Callus Company Inc.
 
